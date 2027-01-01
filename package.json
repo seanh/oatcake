@@ -3,7 +3,7 @@
   "devDependencies": {
     "html-validate": "^11.23.0",
     "lightningcss-cli": "^1.33.0",
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.3"
   },
   "files": [
     "oatcake.min.css"
